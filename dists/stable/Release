@@ -1,23 +1,23 @@
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sat, 12 Dec 2026 11:03:00 +0000
+Date: Sat, 12 Dec 2026 11:12:17 +0000
 Label: apdOS Developer Beta
 Origin: apdOS Developer Beta
 Suite: stable
 MD5Sum:
- efa87737881312e9f4782988c6667eb2              168 Release
+ 263bf24a576092f155a88219ce6f74b9              168 Release
  e4d2a7b1db77d353a3aed5df30d4d07d              581 main/binary-amd64/Packages
- f7d11e6add959203fa6b5f75134979be              430 main/binary-amd64/Packages.gz
+ 834addfbebe707ab5306417582272b4e              430 main/binary-amd64/Packages.gz
 SHA1:
- b60651de97f924219615f3aafbcca60fa8e689da              168 Release
+ 41a14e77cf90b5d902cfacc5ade39a02ea54b0f1              168 Release
  f780abf3a2d9579e52fca1e9ce393678bd6c6338              581 main/binary-amd64/Packages
- a4c260d90f7ecda05005caa87ab80df028043a23              430 main/binary-amd64/Packages.gz
+ 09027e0ddd8e17c0cfb8c242a4b3d42125851cbd              430 main/binary-amd64/Packages.gz
 SHA256:
- bb6f4d28358a355db5053187bbfa23356e5a9afa626aaf8e007d0bb749d7e3b0              168 Release
+ 46fb063d02e2fbbe7d33bcc155f0402ad9f10d87cabe8cf1c1fdf39c97e07340              168 Release
  980e466eb21ab7a4bad26ba0f3a9324f1e468f436aded863343b4dcc5e1d1360              581 main/binary-amd64/Packages
- 6f24c640454ad9227922b2aaba01ba00079b13265187e9d7259788fdb009a4b3              430 main/binary-amd64/Packages.gz
+ 522df0004f24e698b401602a3a9028b2b32f17d6ae62a72104e51c6c275c9a83              430 main/binary-amd64/Packages.gz
 SHA512:
- 12d3fd1549d41424b57eea9ed3f7431e58e443b97a5d56d00bc1dbe05125321847510a500e3cb04fc2afc904207058725ae69f9c6bce238735f7758602d88bca              168 Release
+ af06cdd9a16634ca51be5167d6fe1d9c722249f63bda279deaa68e6038cbb008b037e6945c52e7e7fd20969d9beef05813afed21a82ecc5f1c3b4d017efc1613              168 Release
  f6830c85e70468234c069e5b38e666b8be46641eb40269e9f6b80b5fdf39db23cbcdd7019cf7ed5fb5630e2a40b5947770b52117e45ff6cd86756929b019183f              581 main/binary-amd64/Packages
- a776e7178b2f797c7a66c34f596959d628f65083a8fc9a5453c188a10065bdbb23e8089cd22adee52719ee92d87804a47059cf599a57550b5c497f91202b73fe              430 main/binary-amd64/Packages.gz
+ 21ec530ac8bbd4f85f99705faa3e7de18d8a93610b52c08dcf0674e115cf866872cfd109479c105f56066faac81522bf589e9aa2ad40c1458b5d1c63be579510              430 main/binary-amd64/Packages.gz
