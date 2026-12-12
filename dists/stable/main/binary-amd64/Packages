@@ -1,0 +1,15 @@
+Package: apd-connect
+Version: 1.0
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: kdeconnect, python3-gi, python3-dbus, gir1.2-gtk-3.0, gir1.2-ayatanaappindicator3-0.1
+Filename: pool/main/apd-connect_1.0_all.deb
+Size: 31761354
+MD5sum: d7de739cacba76c97237b4ae565af5bf
+SHA1: ce8e7755ae3fac548c8e61fbb5df5a2928260471
+SHA256: 2aa59303d0ed9b73967e2955a65630adf7e5475b63061b9a75fd1276712c1b2c
+Section: net
+Priority: optional
+Description: apd Connect - Phone and desktop sync client for apdOS
+ Custom Cinnamon tray client and device manager built on kdeconnectd.
+
