@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sat, 12 Dec 2026 11:02:35 +0000
+Date: Sat, 12 Dec 2026 11:03:00 +0000
 Label: apdOS Developer Beta
 Origin: apdOS Developer Beta
 Suite: stable
 MD5Sum:
- db2fd1343f7c51ab6a396f1d2a124d33              168 Release
+ efa87737881312e9f4782988c6667eb2              168 Release
  e4d2a7b1db77d353a3aed5df30d4d07d              581 main/binary-amd64/Packages
- f3da34943b43fbd087eb4b71e9f9d8b3              430 main/binary-amd64/Packages.gz
+ f7d11e6add959203fa6b5f75134979be              430 main/binary-amd64/Packages.gz
 SHA1:
- ed910f760b1821175a1cc7049e335df18ad20fc3              168 Release
+ b60651de97f924219615f3aafbcca60fa8e689da              168 Release
  f780abf3a2d9579e52fca1e9ce393678bd6c6338              581 main/binary-amd64/Packages
- 058ee4a2b07b50741ce8ac5003e6e4ccc4cd1f3a              430 main/binary-amd64/Packages.gz
+ a4c260d90f7ecda05005caa87ab80df028043a23              430 main/binary-amd64/Packages.gz
 SHA256:
- c81984919cf4404f8db07cfe1473ed3e9a850b3f81229f282188330be0badc49              168 Release
+ bb6f4d28358a355db5053187bbfa23356e5a9afa626aaf8e007d0bb749d7e3b0              168 Release
  980e466eb21ab7a4bad26ba0f3a9324f1e468f436aded863343b4dcc5e1d1360              581 main/binary-amd64/Packages
- fe4f4db6aec2c5398e928e1200507507ba4ff8672f879d7d7094b7297a916b96              430 main/binary-amd64/Packages.gz
+ 6f24c640454ad9227922b2aaba01ba00079b13265187e9d7259788fdb009a4b3              430 main/binary-amd64/Packages.gz
 SHA512:
- 07efa4de7561e8d0c0db3b2c37f8428ccdafabf0ac4aece9b9a55180235e453d7aafb0ded7c1888b17b31bdd2b736985d8975c70d6dd31d8acd05e89a12b5990              168 Release
+ 12d3fd1549d41424b57eea9ed3f7431e58e443b97a5d56d00bc1dbe05125321847510a500e3cb04fc2afc904207058725ae69f9c6bce238735f7758602d88bca              168 Release
  f6830c85e70468234c069e5b38e666b8be46641eb40269e9f6b80b5fdf39db23cbcdd7019cf7ed5fb5630e2a40b5947770b52117e45ff6cd86756929b019183f              581 main/binary-amd64/Packages
- 93e494a0db77ec46d8813fc7180f4bf05faaf52d09b01bfb2fce88926bc7759b68e4c19793cd2e5008da4659a9116ae8474efaaf6896ab75116c6644a37b1e99              430 main/binary-amd64/Packages.gz
+ a776e7178b2f797c7a66c34f596959d628f65083a8fc9a5453c188a10065bdbb23e8089cd22adee52719ee92d87804a47059cf599a57550b5c497f91202b73fe              430 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJQBAEBCgA6FiEExPeZqInWtB4SoPjhp/TLGG6mOP0FAmsdKcscHGFwZG9zLWJl
-dGFAcXNvZnR2aXJ0dWFsLnRvcAAKCRCn9MsYbqY4/W1sD/9CfVAOE0ZS1rfuQGL9
-xdtEkVC+XCi2t+jognKBjpxjiS2bBh9towtVv+f3gAYzVZwRYpD56bST2n0vs5xb
-BmM2rUbS8CE/Xs+0KNukoWJt2qkgW2qKH0i7fzsjXG9DcsTUzAnO7xk3jfDc0V5w
-IxLt04RtxeRFecsduBehRgAZMFdSWJR9d/WwYLlKTlkccc/lkRK6t5U/4P45rOlM
-HYGf7dSNeYm1evlZtnvf5jcN0r8PcEH69t/ZEL70C2NDPFTXKXmEvkRoV+n/1Vax
-l/TvibKEog4+yrWZlh/m663HNpP/eYHNTKGJUNJGfwre8iPAujT+yag+dWKrCn80
-esKPCwVBmpm6VHgHtzyMnq7uBR68Nhuv40kk0rdoD2bMHSZWqWKbXdsMcOtNrK6S
-XJhceANWrb/4fsPGwOBdvJD72nlYFvYcENEh4oQ2rSpBkTnbZtt1wyto4N0iW4W8
-Pic+tq5KC0SmjmL1fGVryE0uF+/bRlt1RdnkELUAp9ieMgdLEtYGdHJIlHECJRN/
-63wavLJ2uBkle0ktol10LPvasPZCHtW3fU29Xe7z95h9P/ae4Nhg9iKtvN+D15RP
-dmODJD3SmzQ6E3uDl38fK+Z2JZBNWVwKsjh61z6kCzPcEppK1wFgLFr5wuo4mFt3
-U8qT1KKNrOOx+VOxpHfb5HYuLg==
-=9/gk
+iQJQBAEBCgA6FiEExPeZqInWtB4SoPjhp/TLGG6mOP0FAmsdKeQcHGFwZG9zLWJl
+dGFAcXNvZnR2aXJ0dWFsLnRvcAAKCRCn9MsYbqY4/Rh+D/0TjmT3XTQcA9Xpt+ev
+bzTIixP4un6VpP/s7l6Mmk4oxXg7HKmaS3DAcg+gItN0tCSl443E5eEDI+jF9Zkm
+M08tjzoJBgdBCom3h6mjTrRZmbc6N6lAIyDJXjoEpMd0hJyoSMQpgKyAan1ZnWGy
+1vpL+f7p46frjge1lCerGxmIZdtkKthYIQ9IAhV4MD5B6C4u7iLgcGHc1UffFwe7
+4s9Et0cstlnkvwJ2Y1kr9BFzm1pdCaG41xnfWIT4dL+HoKXehDs2JQsSWekvRdgp
+l+IkGMyDJ43XfGdueCsOTd5xYq2UGrRtCyI97LxChKzl2bVesr4FvQAde1QQ50Ez
+e+tXRFdZueZWPFLZtsqPcL7QVp9h8ctZ2//pzGF2x6URRTM/mTjnoJU0XDhBoYpc
+3QIbTEpNLreNoJXykZm5yR348idYnksVD248/O88VAkzvZZmTeaEHOhxzuVuVcj4
+mTmmk9njQxT4uW8gql70r2I2ea8zozgcvmNjQdzxkQvQ+Zdg0sEdHu+0N9+meUYw
+m6H3osbKJ7zQSKffqxkPgRQrCreStq4jyqg8rob0/JiCsn70nU+hajwO59jZnIQB
+MKGbtWr4FTteuMQPSDyT8zkqymV1/BNH+IfwFo/TcwbgjEbMDUxFe2TEOy8WWlRB
+wczkDp8K/vmwiFXJHsNoZPI9gQ==
+=sOgP
 -----END PGP SIGNATURE-----
