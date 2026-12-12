@@ -1,13 +1,13 @@
 Package: apd-connect
-Version: 1.0
+Version: 1.2
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
 Depends: kdeconnect, python3-gi, python3-dbus, gir1.2-gtk-3.0, gir1.2-ayatanaappindicator3-0.1
-Filename: pool/main/apd-connect_1.0_all.deb
-Size: 31761354
-MD5sum: d7de739cacba76c97237b4ae565af5bf
-SHA1: ce8e7755ae3fac548c8e61fbb5df5a2928260471
-SHA256: 2aa59303d0ed9b73967e2955a65630adf7e5475b63061b9a75fd1276712c1b2c
+Filename: pool/main/apd-connect_1.2_all.deb
+Size: 11640
+MD5sum: d4159f0bdc36222ab6ed8dfba3a0b6bf
+SHA1: e475b7e97faf3a461cec45f517e651c3f7791d44
+SHA256: 40a84b60d65b8970c0561ba4665c69e77434816fb50507c7747c42f7eb97d344
 Section: net
 Priority: optional
 Description: apd Connect - Phone and desktop sync client for apdOS
